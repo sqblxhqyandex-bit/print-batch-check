@@ -287,20 +287,6 @@ export function PdfBatchChecker({ t }: { t: UiStrings }) {
           )}
 
           <div className="pbc-fields">
-            <div className="pbc-field pbc-field-units">
-              <label htmlFor="pdf-units">{t.unitsLabel}</label>
-              <select
-                id="pdf-units"
-              data-tool-input="unit"
-                value={units}
-                onChange={(e) => setUnits(e.target.value as Units)}
-                aria-invalid={errorField === "units" ? true : undefined}
-              >
-                <option value="mm">{t.unitMm}</option>
-                <option value="in">{t.unitIn}</option>
-                <option value="pt">{t.unitPt}</option>
-              </select>
-            </div>
             <div className="pbc-field">
               <label htmlFor="pdf-trim-w">{t.trimWidth}</label>
               <input
@@ -362,6 +348,20 @@ export function PdfBatchChecker({ t }: { t: UiStrings }) {
 
           <details className="pbc-more">
             <summary>{t.moreOptions}</summary>
+            <div className="pbc-field pbc-field-inline">
+              <label htmlFor="pdf-units">{t.unitsLabel}</label>
+              <select
+                id="pdf-units"
+                data-tool-input="unit"
+                value={units}
+                onChange={(e) => setUnits(e.target.value as Units)}
+                aria-invalid={errorField === "units" ? true : undefined}
+              >
+                <option value="mm">{t.unitMm}</option>
+                <option value="in">{t.unitIn}</option>
+                <option value="pt">{t.unitPt}</option>
+              </select>
+            </div>
             <div className="pbc-field pbc-field-inline">
               <label htmlFor="pdf-tol">{t.toleranceLabel}</label>
               <input
