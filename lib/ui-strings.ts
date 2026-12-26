@@ -15,6 +15,7 @@ const primary = {
   poweredBy: "Powered by ShipSite",
   faqTitle: "Frequently asked questions",
   onThisPage: "On this page",
+  relatedPages: "Related pages",
   legalUpdated: "Last updated",
   pricingFreeCta: "Check PDFs free",
   pricingPaidCta: "Not on sale yet",

@@ -56,6 +56,12 @@
           "title": "Page overlay",
           "body": "An overlay per page draws the declared boxes over the rendered page so the gap is visible rather than only stated. The overlay follows the boxes the file declares; it never redraws artwork to hide a short bleed."
         }
+      ],
+      "links": [
+        {
+          "label": "How to check if a PDF is print ready",
+          "href": "/how-to-check-if-a-pdf-is-print-ready/"
+        }
       ]
     },
     {

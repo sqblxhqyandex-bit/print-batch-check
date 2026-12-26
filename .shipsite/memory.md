@@ -18,7 +18,7 @@ _(none yet)_
 - 2026-12-26 · 品牌方向是「Press Keylines」：整幅流程洋红 #C4146B 印场托白色工具卡，全站唯一样式母题是实线洋红成品框 / 虚线印青 #17687A 出血框；标题 Sora、正文 IBM Plex Sans，地面 #F0F1EE、墨黑 #15171A。 — why: 这是 approved 的 DESIGN.md 契约（turn 2 检查通过），全站页眉、卡片、定价推荐档、叠图与页脚都沿用这套 token 与母题。 (from run_71b32e78-a03-design)
 
 ## Open issues
-_(none yet)_
+- 2026-12-26 · The owner's Cloudflare account is at its D1 limit (10/10 databases, all belonging to other sites), so print-batch-check's events D1 (and therefore the wrangler.toml DB binding for /api/_site/events and /api/contact) cann — why: Cloudflare API POST /accounts/<id>/d1/database answered 403 code 7406 "System limit reached: databases per account (10)"; production Worker print-batch-check has no DB binding and wrangler.toml declares none. (from run_2e8e4ba2-2f9)
 
 ## Lessons
 _(none yet)_
