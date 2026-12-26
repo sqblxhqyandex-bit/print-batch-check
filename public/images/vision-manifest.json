@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-26T03:11:58.307Z",
+  "assets": {
+    "/images/proof-sheets-counter.png": {
+      "path": "/images/proof-sheets-counter.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Two stacks of blank white paper sheets of different sizes rest at angles on a plain gray surface. No printed content, job ticket, or text is visible.",
+      "subjectTags": [
+        "paper",
+        "paper-stack",
+        "white-sheets",
+        "blank",
+        "gray-background",
+        "still-life"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-26T03:11:58.307Z",
+      "sourceEtag": "1158954c746af94f6afe37bcd42092f0"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-26T03:11:58.307Z"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "title": "Print Batch Check – Terms of Use",
+  "description": "The terms for using the Print Batch Check print ready file checker: what the report is, what it is not, how paid plans renew, and who runs the site.",
+  "h1": "Print Batch Check terms of use",
+  "heroText": "These terms govern your use of Print Batch Check. The checker reports the page boxes and artwork coverage it reads in a PDF; it does not certify a press file or correct one. Using the site means you have read and accepted these terms.",
+  "ctas": [
+    {
+      "label": "Read the privacy policy",
+      "href": "/privacy/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-this-site-is",
+      "title": "What this site is",
+      "body": "Print Batch Check is an independent print ready file checker, run by its owner. It is a tool for inspecting documents you have the right to work with.",
+      "items": [
+        {
+          "title": "An independent site",
+          "body": "Print Batch Check is not affiliated with any press, preprint vendor, PDF software maker or printer whose name a checklist may mention. No relationship is claimed."
+        },
+        {
+          "title": "What the report means",
+          "body": "A report describes the TrimBox, BleedBox and CropBox values declared in a PDF and the artwork coverage measured from its rendering. It is a reading of the file, not a certification of print."
+        },
+        {
+          "title": "What a pass does not promise",
+          "body": "A batch that shows no issue has met the trim size and bleed you set. It does not confirm colour, font embedding, transparency or the rest of a press's requirements."
+        }
+      ]
+    },
+    {
+      "id": "your-responsibilities",
+      "title": "Your responsibilities",
+      "body": "You are answerable for the files you open and for the decisions you take from the report.",
+      "items": [
+        {
+          "title": "Rights to the files",
+          "body": "Only open a PDF you own or have permission to inspect. The checker makes no copy of a file and imposes no restriction on its use beyond that."
+        },
+        {
+          "title": "The print decision",
+          "body": "Read the report and the per-page page overlay before you release artwork. Where a result looks wrong, write from the [contact page](/contact/) with the input and the result you expected."
+        },
+        {
+          "title": "No automatic repair",
+          "body": "The checker reports issues; it does not change a file. A box it flags is a decision for you to take in your own software."
+        }
+      ]
+    },
+    {
+      "id": "paid-plans",
+      "title": "Paid plans, renewal and cancellation",
+      "body": "A paid plan gives you a larger batch and saved history. Its price and period are those shown on the [pricing page](/pricing/) at the point of purchase.",
+      "items": [
+        {
+          "title": "Billing",
+          "body": "A subscription renews on its period until you cancel it. The monthly and yearly prices are the ones stated on the pricing page; a yearly plan is billed once for the year."
+        },
+        {
+          "title": "Cancelling",
+          "body": "You can cancel at any time. The plan remains active to the end of the period already paid, and a one-time pass simply runs out at the end of its stated days."
+        },
+        {
+          "title": "Refunds",
+          "body": "The refund terms are set out on the [refund policy](/refund/) page and apply to every purchase."
+        }
+      ]
+    },
+    {
+      "id": "liability",
+      "title": "Limits of liability",
+      "body": "The site and the checker are provided as they are. Where the law allows, Print Batch Check is not liable for a print run, a lost job or a loss of profit that follows from a report or from a file you released.",
+      "items": [
+        {
+          "title": "No warranty of fitness",
+          "body": "No warranty is given that a report is free of error or that a batch will be accepted by a printer. You keep responsibility for the final press file."
+        },
+        {
+          "title": "Data on your device",
+          "body": "Because the check happens in your browser, the site cannot recover a file, a setting or a report that was cleared on your device."
+        }
+      ]
+    },
+    {
+      "id": "changes",
+      "title": "Changes to these terms",
+      "body": "These terms may change as the site changes. A change that affects a plan you have already paid for takes effect at your next renewal, and the terms in force at purchase apply to that purchase."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does a clean report mean my file will print?",
+      "answer": "No. A clean report means the page boxes and artwork coverage match the trim size and bleed you set. Print Batch Check does not cover colour, fonts, transparency, ink limits or the printer's own specification, and the printer still decides whether the file is accepted."
+    },
+    {
+      "question": "Can Print Batch Check correct a PDF for me?",
+      "answer": "No. The checker only reads: it reports a box that is declared but not covered, a page whose size differs from the rest, and missing metadata, then hands you a checklist to work from. The change itself is made in your own layout software."
+    },
+    {
+      "question": "What kind of subscription do I buy?",
+      "answer": "A plan is a monthly or yearly subscription, or a one-time pass. A subscription renews until cancelled; a pass runs out at the end of its stated days. Prices and what each plan includes are on the [pricing page](/pricing/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Print Batch Check – Terms of Use",
+    "description": "The terms for using the Print Batch Check print ready file checker: what the report is, what it is not, how paid plans renew, and who runs the site.",
+    "url": "https://site.example/terms/",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Print Batch Check",
+      "url": "https://site.example/"
+    }
+  }
+}

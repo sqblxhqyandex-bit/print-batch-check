@@ -1,0 +1,219 @@
+{
+  "title": "Batch PDF Preflight Pricing – Printable Reports and History | Print Batch Check",
+  "description": "Batch PDF preflight pricing for small print shops: a free browser check, Pro from $9.99 a month, Studio for full-day batches, and a one-time Order Pass.",
+  "h1": "Pricing for batch PDF preflight reports",
+  "heroText": "These plans are for print shop staff who check customer PDFs before an order goes to press. Checking a batch stays free in your browser; the paid plans add a bigger batch, a printable handoff report, and saved history so a re-run shows which issues cleared. No sign-in is needed to check a batch.",
+  "ctas": [
+    {
+      "label": "Start a free check",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "Pick the plan that matches how many orders land in a day. The monthly view is the default; the yearly view shows the same tier billed once a year.",
+      "items": [
+        {
+          "title": "Free — $0",
+          "body": "Check up to 5 PDFs per batch, 5 batches a month. Per-page TrimBox and BleedBox overlay, the issue list, and the CSV correction checklist are included. No sign-in, no upload."
+        },
+        {
+          "title": "Pro — $9.99/mo or $99/yr",
+          "body": "Up to 50 PDFs per batch, 40 batches a month, 90 days of saved history. Adds a printable handoff report with per-page fix notes and a saved record of each check."
+        },
+        {
+          "title": "Studio — $24.99/mo or $249/yr",
+          "body": "Up to 200 PDFs per batch, 150 batches a month, 365 days of saved history, and 25 saved order presets. Adds a batch-wide summary and page-by-page comparison on re-submission."
+        },
+        {
+          "title": "Order Pass — $4.99 once, 7 days",
+          "body": "One backlog order: 10 batches of up to 50 PDFs for 7 days, with a printable handoff report. Nothing renews — the pass ends after 7 days."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "What separates the plans",
+      "body": "Each row below is the limit or feature that actually differs between tiers.",
+      "table": {
+        "caption": "Plan limits by tier",
+        "columns": [
+          "Tier",
+          "Price",
+          "Files per batch",
+          "Batches per month",
+          "Saved history",
+          "Printable report",
+          "Saved order presets"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Free",
+              "$0",
+              "5",
+              "5",
+              "0 days",
+              "No",
+              "No"
+            ],
+            "status": "working",
+            "recordKey": "tier-free"
+          },
+          {
+            "cells": [
+              "Pro (monthly)",
+              "$9.99/mo",
+              "50",
+              "40",
+              "90 days",
+              "Yes",
+              "No"
+            ],
+            "status": "working",
+            "recordKey": "tier-pro"
+          },
+          {
+            "cells": [
+              "Pro (yearly)",
+              "$99/yr",
+              "50",
+              "40",
+              "90 days",
+              "Yes",
+              "No"
+            ],
+            "status": "working",
+            "recordKey": "tier-pro-annual"
+          },
+          {
+            "cells": [
+              "Studio (monthly)",
+              "$24.99/mo",
+              "200",
+              "150",
+              "365 days",
+              "Yes",
+              "25"
+            ],
+            "status": "working",
+            "recordKey": "tier-studio"
+          },
+          {
+            "cells": [
+              "Studio (yearly)",
+              "$249/yr",
+              "200",
+              "150",
+              "365 days",
+              "Yes",
+              "25"
+            ],
+            "status": "working",
+            "recordKey": "tier-studio-annual"
+          },
+          {
+            "cells": [
+              "Order Pass",
+              "$4.99 once, 7 days",
+              "50",
+              "10",
+              "30 days",
+              "Yes",
+              "No"
+            ],
+            "status": "working",
+            "recordKey": "tier-order-pass"
+          }
+        ]
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "Short answers on how billing, cancelling, and refunds work for these plans."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How does billing work?",
+      "answer": "Pro and Studio bill monthly or yearly from the day you subscribe; the yearly option is one charge for the whole year. Order Pass is a single one-time charge that covers 7 days and does not renew. Card details are handled by the hosted checkout, and any tax is shown there before you pay."
+    },
+    {
+      "question": "Can I cancel a subscription?",
+      "answer": "Yes, you can cancel at any time from your plan settings. The plan stays active to the end of the period you already paid for, then drops back to the free limits. Your batches already checked stay visible for the history window your plan gave you."
+    },
+    {
+      "question": "What are the refund rules?",
+      "answer": "If a payment was taken in error or the paid features did not work as described, request a refund within the period stated in our refund policy and we will review it. Order Pass is a one-time purchase; once its 7 days have started it is generally not refunded."
+    },
+    {
+      "question": "What happens to my files when a plan ends?",
+      "answer": "Files are never stored on our servers, so ending a plan cannot lose a document. The saved history entries older than the free tier's window are no longer shown, and checking a batch continues with the free tier's 5 files per batch and 5 batches a month."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://site.example/pricing/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Pricing",
+            "item": "https://site.example/pricing/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://site.example/pricing/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does billing work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pro and Studio bill monthly or yearly from the day you subscribe; the yearly option is one charge for the whole year. Order Pass is a single one-time charge that covers 7 days and does not renew. Card details are handled by the hosted checkout, and any tax is shown there before you pay."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I cancel a subscription?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, you can cancel at any time from your plan settings. The plan stays active to the end of the period you already paid for, then drops back to the free limits. Your batches already checked stay visible for the history window your plan gave you."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What are the refund rules?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "If a payment was taken in error or the paid features did not work as described, request a refund within the period stated in our refund policy and we will review it. Order Pass is a one-time purchase; once its 7 days have started it is generally not refunded."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens to my files when a plan ends?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Files are never stored on our servers, so ending a plan cannot lose a document. The saved history entries older than the free tier's window are no longer shown, and checking a batch continues with the free tier's 5 files per batch and 5 batches a month."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

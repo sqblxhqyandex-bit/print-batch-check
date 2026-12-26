@@ -1,0 +1,16 @@
+{
+  "name": "Print Batch Check",
+  "short_name": "Print Batch Check",
+  "description": "Check a batch of PDFs against one trim size and bleed. See per-page TrimBox and BleedBox overlays, artwork coverage gaps, and export a correction checklist. No upload.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f0f1ee",
+  "theme_color": "#f0f1ee",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "title": "Print Batch Check – Free Print Ready File Checker for PDFs",
+  "description": "Check a batch of local PDFs against one trim size and bleed, free in your browser. See per-page TrimBox and BleedBox overlays and export a correction checklist CSV.",
+  "h1": "Print ready file checker for a batch of PDFs",
+  "heroText": "This print ready file checker reads a batch of local PDFs against one trim size and bleed and reports, page by page, what the file declares and where the artwork actually reaches. It runs free in your browser with no sign-up, and local PDF processing means no file is uploaded. The same result doubles as a pdf bleed checker on every page it opens.",
+  "ctas": [
+    {
+      "label": "Check this batch",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See batch report plans",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "specification",
+      "title": "One trim size for the whole batch",
+      "body": "Every file in the batch is measured against a single order specification, so a batch of mixed page sizes is caught rather than averaged.",
+      "items": [
+        {
+          "title": "The order specification",
+          "body": "Enter the trim size for the job and the bleed on all four sides. Both are stated in millimeters or inches, and the same numbers apply to every PDF dropped into the batch."
+        },
+        {
+          "title": "What counts as a mismatch",
+          "body": "A PDF whose declared TrimBox differs from the trim size you entered is flagged at that page, with the measured figure beside the expected one. Mixed page sizes inside one document are listed file by file instead of collapsing into one verdict."
+        },
+        {
+          "title": "Read locally, in order",
+          "body": "Files are opened one after another from your own disk with local PDF processing. A file that will not open is marked for manual review and does not stop the rest of the batch from being checked. The [privacy policy](/privacy/) says what the site keeps, which is nothing from a batch."
+        }
+      ]
+    },
+    {
+      "id": "boxes-and-coverage",
+      "title": "Declared boxes are not artwork",
+      "body": "A PDF can declare a bleed box and still hold artwork that stops at the trim line, so the checker reports the declaration and the visible evidence separately.",
+      "items": [
+        {
+          "title": "TrimBox and BleedBox",
+          "body": "The TrimBox states the finished page size after the sheet is cut, and the BleedBox states how far the production area extends beyond it. Both are numbers written into the file, and both are compared with the spec you entered, per page. The five page boundaries this relies on are defined in the open [PDF page-box reference](https://www.llion.net/pdf/page-boxes.html)."
+        },
+        {
+          "title": "MediaBox and CropBox",
+          "body": "The MediaBox gives the physical sheet and the CropBox the visible region. Missing metadata in either is recorded as it stands, never filled in with an assumed value."
+        },
+        {
+          "title": "Artwork coverage",
+          "body": "Each page is rendered from its local bytes and sampled along the four edges outside the trim line. A page that declares bleed while the artwork stops inside the trim is reported as its own finding, because a declared box is not proof that pixels cover it."
+        },
+        {
+          "title": "Page overlay",
+          "body": "An overlay per page draws the declared boxes over the rendered page so the gap is visible rather than only stated. The overlay follows the boxes the file declares; it never redraws artwork to hide a short bleed."
+        }
+      ]
+    },
+    {
+      "id": "handoff-and-limits",
+      "title": "A checklist the sender can act on",
+      "body": "The export turns every finding into a row the sender can work from without opening the tool. A row carries the file name, the page number counted from one, the issue, the expected value, the measured value, and the next step.",
+      "items": [
+        {
+          "title": "Correction checklist CSV",
+          "body": "One CSV export lists each file and page with its issue and fix, ready to paste into the job ticket you send back. Shares the batch. The download is plain UTF-8, and the original PDF stays untouched. The limits that apply to a batch are set out in the [plans](/pricing/)."
+        },
+        {
+          "title": "Flagged for manual review",
+          "body": "A file that cannot be read, a page with no boxes, and artwork that cannot be judged with confidence all carry the manual review flag. None of them is ever reported as passing."
+        },
+        {
+          "title": "What it does not do",
+          "body": "It does not add bleed, edit boxes, convert color, or repair artwork, and it does not print a guaranteed ready-to-run approval. Final sign-off stays with your shop. Read [how files are handled](/privacy/) or the [terms of use](/terms/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is this print ready file checker free to use?",
+      "answer": "Yes. The check runs free in your browser with no sign-up, up to 5 PDFs per batch and 5 batches a month, and the CSV correction checklist downloads at no cost. Paid plans raise the batch size and the monthly count and add a printable handoff report with saved history; the plans are on the pricing page."
+    },
+    {
+      "question": "Does the tool work as a pdf bleed checker?",
+      "answer": "It does. Each page's declared BleedBox is compared with the bleed you set, and rendered artwork is sampled along the four edges outside the trim line. The result separates a declaration from actual artwork coverage, so a file that claims bleed it does not carry is caught."
+    },
+    {
+      "question": "Do my files get uploaded?",
+      "answer": "No. Local PDF processing keeps each file in your browser: the bytes are read from your disk, rendered on your device, and discarded when you close the tab. No file name, page result, or document byte is sent to a server, and nothing is stored after the batch."
+    },
+    {
+      "question": "What happens to a PDF that cannot be read?",
+      "answer": "It is listed with a manual review flag and the reason it failed, and the remaining files in the batch are still checked. A page with no TrimBox or BleedBox, or artwork too ambiguous to sample, receives the same treatment rather than a pass."
+    },
+    {
+      "question": "Why does a file show bleed in the box but still fail?",
+      "answer": "The file declares a BleedBox four millimeters beyond trim while the rendered artwork stops at the trim line. The declaration is real, the coverage is not. The page overlay shows the empty band and the row says the artwork does not reach the bleed you set."
+    },
+    {
+      "question": "Can I use the CSV checklist to tell a client what to fix?",
+      "answer": "Yes. Each row names the file, the one-based page number, the expected and measured value, and the next step, so the sender can correct the file without rerunning the check. Re-check the corrected batch to see which findings cleared."
+    },
+    {
+      "question": "Does checking a batch change my PDFs?",
+      "answer": "No. The original files stay exactly as they were; nothing is rewritten, resized, or repaired. The only output is the on-screen result and the CSV you choose to download."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://site.example/#app",
+        "name": "Print Batch Check",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Any modern desktop browser",
+        "url": "https://site.example/",
+        "description": "Browser-based batch check of local PDFs against one trim size and bleed, with per-page TrimBox and BleedBox overlays and a CSV correction checklist.",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Print Batch Check"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://site.example/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is this print ready file checker free to use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The check runs free in your browser with no sign-up, up to 5 PDFs per batch and 5 batches a month, and the CSV correction checklist downloads at no cost. Paid plans raise the batch size and the monthly count and add a printable handoff report with saved history; the plans are on the pricing page."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the tool work as a pdf bleed checker?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It does. Each page's declared BleedBox is compared with the bleed you set, and rendered artwork is sampled along the four edges outside the trim line. The result separates a declaration from actual artwork coverage, so a file that claims bleed it does not carry is caught."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do my files get uploaded?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Local PDF processing keeps each file in your browser: the bytes are read from your disk, rendered on your device, and discarded when you close the tab. No file name, page result, or document byte is sent to a server, and nothing is stored after the batch."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens to a PDF that cannot be read?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is listed with a manual review flag and the reason it failed, and the remaining files in the batch are still checked. A page with no TrimBox or BleedBox, or artwork too ambiguous to sample, receives the same treatment rather than a pass."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does a file show bleed in the box but still fail?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The file declares a BleedBox four millimeters beyond trim while the rendered artwork stops at the trim line. The declaration is real, the coverage is not. The page overlay shows the empty band and the row says the artwork does not reach the bleed you set."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use the CSV checklist to tell a client what to fix?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Each row names the file, the one-based page number, the expected and measured value, and the next step, so the sender can correct the file without rerunning the check. Re-check the corrected batch to see which findings cleared."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does checking a batch change my PDFs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The original files stay exactly as they were; nothing is rewritten, resized, or repaired. The only output is the on-screen result and the CSV you choose to download."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

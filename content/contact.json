@@ -1,0 +1,84 @@
+{
+  "title": "Print Batch Check – Contact",
+  "description": "Write to Print Batch Check through the message form: what to include about a wrong result, a missing feature, a plan question, or a deletion request.",
+  "h1": "Contact Print Batch Check",
+  "heroText": "If a batch result looks wrong, a feature is missing, or a plan question is open, write through the message form on this page. The message goes to the owner of Print Batch Check and no one else reads it.",
+  "ctas": [
+    {
+      "label": "Send a message to Print Batch Check",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write-about",
+      "title": "What to write about",
+      "body": "Each kind of message has one place here. Pick the one that matches, and include the details listed with it so the message can be acted on.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Include the trim size and bleed you set, the page the report flagged, and the result you expected. A PDF you cannot send is fine; name the page box or the measured coverage instead."
+        },
+        {
+          "title": "A missing feature or a file it could not read",
+          "body": "Say what your batch was and which file or format the checker could not process. Describe the job you need done rather than a specific screen control."
+        },
+        {
+          "title": "A plan, billing or cancellation question",
+          "body": "Include the plan name and, for a billing question, the account address you signed in with. Do not send a card number or a full payment receipt; the payment provider keeps those."
+        },
+        {
+          "title": "A privacy or deletion request",
+          "body": "Include the account address you signed in with and what you want removed. A check made without an account leaves nothing on the site to delete."
+        }
+      ]
+    },
+    {
+      "id": "when-to-expect-a-reply",
+      "title": "When to expect a reply",
+      "body": "Messages are read in the order they arrive, and a message with the details above is the easiest to answer. A wrong-result or unreadable-file report gets a reply after the page and input have been reproduced; a billing question is checked against the account record it names.",
+      "items": [
+        {
+          "title": "Replying to you",
+          "body": "The reply goes to the address on the message form, so check it for a reply before writing again. One clear message with the input and the expected result is worth more than several short ones."
+        },
+        {
+          "title": "What a reply cannot promise",
+          "body": "The site cannot tell you whether a printer will accept a file or what a press will do with it. A question about a press run belongs with that printer."
+        }
+      ]
+    },
+    {
+      "id": "what-this-form-cannot-help-with",
+      "title": "What this form cannot help with",
+      "body": "The form reaches the owner of this site, not a printer or a PDF vendor.",
+      "items": [
+        {
+          "title": "Printing, quotes and press runs",
+          "body": "Print Batch Check does not print, quote or accept artwork. A question about a price for a run, a turnaround or a proof goes to your printer."
+        },
+        {
+          "title": "Editing a file for you",
+          "body": "The checker changes nothing in a PDF. It cannot resize a page, add bleed or repair a font; the report tells you what to correct in your own software."
+        },
+        {
+          "title": "Account recovery by another route",
+          "body": "A sign-in problem is handled from this form with the account address you signed in with. There is no other place to ask for it, and no phone number is offered."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Print Batch Check – Contact",
+    "description": "Write to Print Batch Check through the message form: what to include about a wrong result, a missing feature, a plan question, or a deletion request.",
+    "url": "https://site.example/contact/",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Print Batch Check",
+      "url": "https://site.example/"
+    }
+  }
+}
