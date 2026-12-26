@@ -1,0 +1,126 @@
+{
+  "title": "Print Batch Check – Privacy Policy",
+  "description": "How Print Batch Check handles PDFs you open in the browser, what the page stores locally, and what a paid plan keeps on its server.",
+  "h1": "Print Batch Check privacy policy",
+  "heroText": "Print Batch Check is a browser-local print ready file checker. The PDFs you inspect stay in your browser and are never uploaded to this site. This policy states what is processed where, what is stored locally, and what a paid plan adds.",
+  "ctas": [
+    {
+      "label": "Read the Terms of Use",
+      "href": "/terms/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "pdfs-stay-in-your-browser",
+      "title": "Your PDFs stay in your browser",
+      "body": "The checker opens each PDF you add from your own device and reads its page boxes without sending the file anywhere. No file leaves your machine during a check, and no copy of a document you inspected is kept by this site.",
+      "items": [
+        {
+          "title": "What the check reads",
+          "body": "Each page's declared TrimBox and BleedBox, plus the rendered artwork coverage measured against the trim size and bleed you set."
+        },
+        {
+          "title": "What it returns",
+          "body": "A per-file, per-page list of issues, a page overlay of the boxes it read, and a CSV export of the correction checklist."
+        },
+        {
+          "title": "What it does not do",
+          "body": "It does not upload, store, share, or make an automatic fix to any document."
+        }
+      ]
+    },
+    {
+      "id": "what-the-page-stores",
+      "title": "What this site stores",
+      "body": "Nothing the checker reads is sent to this site. What is stored lives in your own browser and is there so the page works between visits.",
+      "items": [
+        {
+          "title": "Local browser storage",
+          "body": "Your trim size and bleed setting are kept on this device so a repeat batch starts with the same specification. You can clear this setting in your browser at any time."
+        },
+        {
+          "title": "Server logs",
+          "body": "The page records ordinary request logs when it is loaded. No log entry contains a document you checked."
+        },
+        {
+          "title": "Analytics",
+          "body": "This site keeps no advertising or tracking cookies. See the [cookie notice](/cookies/) for the one storage item used."
+        }
+      ]
+    },
+    {
+      "id": "paid-plans",
+      "title": "When you have a paid plan",
+      "body": "A paid plan is the only part of the site that keeps records on a server: your account and the history of batch checks you signed in to save. The PDFs themselves are not part of that record.",
+      "items": [
+        {
+          "title": "Account record",
+          "body": "Your sign-in identity and your plan status are held on the site's server so your allowance and saved history can be counted."
+        },
+        {
+          "title": "Saved history",
+          "body": "Saved batch summaries are kept for the number of days your plan states, so you can reopen a past check. Cancel a plan and the history follows the days already set out for it."
+        },
+        {
+          "title": "Payment details",
+          "body": "A payment is handled by the payment provider. This site does not see or store your card number."
+        }
+      ]
+    },
+    {
+      "id": "your-choices",
+      "title": "Your choices",
+      "body": "You can use the checker without an account, and you decide whether a check is saved to history. The controls below cover the rest.",
+      "items": [
+        {
+          "title": "Without an account",
+          "body": "The checker runs on your device with no sign-in. Clearing your browser's site data removes the stored trim size and bleed; nothing on a server depends on it."
+        },
+        {
+          "title": "With an account",
+          "body": "You can ask for the history attached to your account to be deleted by writing from the [contact page](/contact/). Include the account address you signed in with so the request can be matched."
+        },
+        {
+          "title": "Who runs this site",
+          "body": "Print Batch Check is an independent site run by its owner, with no name, brand or trading history behind it."
+        }
+      ]
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Are my press files uploaded when I check them?",
+      "answer": "No. Print Batch Check reads the PDFs you select from your own device and does not send a file to this site. The check, the page overlay and the CSV export all happen in your browser; a paid plan only stores the summary of a check you chose to save."
+    },
+    {
+      "question": "Does this site sell or share my information?",
+      "answer": "No. Print Batch Check has no advertising partners and no data-sharing arrangement, and the only information it holds on a server is what a paid plan needs: your sign-in identity, your plan status and the saved batch summaries you asked to keep."
+    },
+    {
+      "question": "How long is a saved batch history kept?",
+      "answer": "Saved history is kept for the number of days your plan states, counted from the day the check was saved, so an older summary drops out on its own. Which plan gives how many days is set out on the [pricing page](/pricing/)."
+    },
+    {
+      "question": "Can I ask for my data to be deleted?",
+      "answer": "Yes. Write from the [contact page](/contact/) with the account address you signed in with, say that you want the account and its saved history removed, and the request is acted on for that account. A check made without signing in leaves nothing on the site to delete."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Print Batch Check – Privacy Policy",
+    "description": "How Print Batch Check handles PDFs you open in the browser, what the page stores locally, and what a paid plan keeps on its server.",
+    "url": "https://site.example/privacy/",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Print Batch Check",
+      "url": "https://site.example/"
+    }
+  }
+}

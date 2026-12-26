@@ -1,0 +1,1280 @@
+{
+  "title": "Print Ready File Checker – Batch PDF Trim & Bleed Check",
+  "description": "Check a batch of PDFs against one trim size and bleed. See per-page TrimBox and BleedBox overlays, artwork coverage gaps, and export a correction checklist. No upload.",
+  "brandName": "Print Batch Check",
+  "domain": "print-batch-check.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Print Batch Check – Free Print Ready File Checker for PDFs",
+    "description": "Check a batch of local PDFs against one trim size and bleed, free in your browser. See per-page TrimBox and BleedBox overlays and export a correction checklist CSV.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "PDF Checker",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "b6a3c0a317abfd91f7eec42588b76bd2a8fcc4fe2cf19fd42afc7a966bfe8d2c",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:49a4c410bb312b561ba84c7f398e3f3af4808900fcda5675d76e6fbec23ca35b",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "Printable Reports and History | Print Batch Check",
+    "description": "Batch PDF preflight pricing for small print shops: a free browser check, Pro from $9.99 a month, Studio for full-day batches, and a one-time Order Pass.",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "Pricing",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "02fb8562ba4f807f13d836a64f215787cc01914c7018fd999993c33303054107",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:bee601696ab017bd6d8fda50806565f57278e39bbc980781c5dbd8c19423f8fa",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Print Batch Check – Privacy Policy",
+    "description": "How Print Batch Check handles PDFs you open in the browser, what the page stores locally, and what a paid plan keeps on its server.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "78df717e779b49d39208ab43254a3469dc10d4b7322ca5c0c303e28ab8eb013d",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:a209f98116d494eb3c81111d039924b2a886ab66f0f150a048f21f604e4a8036",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Print Batch Check – Terms of Use",
+    "description": "The terms for using the Print Batch Check print ready file checker: what the report is, what it is not, how paid plans renew, and who runs the site.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Terms",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "cb66038184215bac6b2617c729229a7a4b298da29c38f124e5f0a3cac140bd2c",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:2e5884fdc9fa16b804be0bed8aeb558d7e76b2dba1f44e9a3dcd7c8d2608529d",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Print Batch Check – Contact",
+    "description": "Write to Print Batch Check through the message form: what to include about a wrong result, a missing feature, a plan question, or a deletion request.",
+    "index": false,
+    "canonical": "/contact/",
+    "navLabel": "Print Batch Check – Contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "485a721d400f3c79f2edc95bd44a93f508278090aefebd47690ca700095771e7",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:5c560256f66f39192c07d7fc4b56c49abfdaaef244791ceda1c8a93ffab97f1b",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Print Batch Check – Cookie Notice",
+    "description": "Print Batch Check sets no advertising or tracking cookies. This notice lists the one storage item the page keeps in your browser and why.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Print Batch Check – Cookie Notice",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "d684b236a9c149f6b3e459ef17cb666eb1fa3c4b8789bae7d00830ce3a0edb2d",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:ff889ad096794beea7349c90139a73cabb5b3499c09dadec325f5428051ce539",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund",
+    "title": "Print Batch Check – Refund Policy",
+    "description": "How refunds work for a Print Batch Check plan or Order Pass: the period in which a request is taken, what to include, and how the money is returned.",
+    "index": false,
+    "canonical": "/refund/",
+    "navLabel": "Print Batch Check – Refund Policy",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/refund/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "d2a7b8650f88a69f5b61781b14efe84df44ced9cb18dec22275c6ce1baac7eb5",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:cf89b78e6b0ca408872f12992f6fe84382f20b302c750b8ac21a7bb203e77c27",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  }
+],
+  "nav": [
+  {
+    "label": "PDF Checker",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#f0f1ee",
+  "surface": "#ffffff",
+  "text": "#15171a",
+  "accent": "#c4146b",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "",
+  "navigationModel": "",
+  "heroComposition": "",
+  "radiusFamily": "",
+  "buttonGeometry": "",
+  "surfaceTreatment": "",
+  "backgroundTexture": "",
+  "dataDisplay": "",
+  "iconLanguage": "",
+  "sectionSequence": [
+    "hero-tool",
+    "specification",
+    "boxes-and-coverage",
+    "handoff-and-limits",
+    "faq",
+    "closing-check-this-batch",
+    "footer"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "",
+    "",
+    ""
+  ],
+  "typeScale": 1.32,
+  "headingWeight": 600,
+  "headingCase": "none",
+  "contentMeasure": 70,
+  "maxWidth": 1200,
+  "colors": {
+    "background": "#f0f1ee",
+    "surface": "#ffffff",
+    "text": "#15171a",
+    "accent": "#c4146b",
+    "secondary": "#17687a",
+    "gradient": {
+      "angle": 150,
+      "from": "#ebd6de",
+      "to": "#e3afc7"
+    },
+    "font": "'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif",
+    "headingFont": "'Sora', ui-sans-serif, system-ui, sans-serif"
+  },
+  "variantDefaults": {
+    "hero": "",
+    "tool": "",
+    "cards": "",
+    "faq": "",
+    "media": "",
+    "prose": "",
+    "actions": "",
+    "table": "",
+    "select": "",
+    "slider": ""
+  },
+  "aestheticDirection": "",
+  "customDialect": {
+    "space": {
+      "related": 0.9,
+      "group": 1,
+      "section": 1.15
+    },
+    "displayFloorBoost": 1.05,
+    "textureOpacity": 0.06,
+    "motion": {
+      "duration": 0.9,
+      "distance": 0.8,
+      "ease": "cubic-bezier(0.2,0.7,0.2,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "A declared box isn't proof.",
+    "lede": "Check a batch of PDFs page by page, see what each file declares and where the artwork actually reaches, then export the fix list."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav",
+        "variant": "单行页眉：左侧套准角标 + 站名 Print Batch Check，右侧三个链接成组靠近；底色为浅印纸色，与下方洋红工",
+        "label": "Header"
+      },
+      {
+        "type": "stack",
+        "variant": "首屏工具舞台：整幅洋红印场，仅一行紧凑 H1，下接一张白色大工具卡；opening 段的说明文字作为 intro 排在工",
+        "children": [
+          {
+            "type": "hero",
+            "variant": "仅一行 H1（冻结标题），上方无导语、无徽章、无图片；白色文字压在洋红场上",
+            "source": "opening",
+            "label": "Print ready file checker for a batch of PDFs",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "一张白色大圆角工具卡：左侧为文件投递区、四个规格字段（Units、Trim width、Trim height、Blee",
+            "label": "Batch PDF check",
+            "capability": "batch-pdf-check"
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "variant": "首屏以下回到浅印纸地面：左文右图的规格段",
+        "children": [
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "prose",
+                "variant": "H2 与一句导语在下，三条说明以紧凑清单排在导语之后；段落左缘与工具卡左缘对齐",
+                "source": "specification"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 5,
+            "children": [
+              {
+                "type": "media",
+                "variant": "一张 4:3 横向照片压满栏宽，浅墨色调退到文字后面，图下小字说明只描述画面里看得见的东西",
+                "source": "specification",
+                "label": "Stacked proof sheets on the counter"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 12,
+            "children": [
+              {
+                "type": "prose",
+                "variant": "本段右侧（宽屏）配一张代码绘制的双套准线示意：实线洋红成品框、虚线印青出血框、两者间空带标注毫米读数——页面只画线，不用",
+                "source": "boxes-and-coverage"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 12,
+            "children": [
+              {
+                "type": "prose",
+                "variant": "清单交接段：CSV 字段名（file、page、issue、expected、measured、next_step）成组",
+                "source": "handoff-and-limits"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "faq",
+        "variant": "折叠问答，一次只展开一项；问题用标题字重，答案常规色，展开图标是套准角标的简化",
+        "source": "faq",
+        "label": "Questions"
+      },
+      {
+        "type": "actions",
+        "variant": "页尾唯一动作：实色洋红主按钮「Check this batch」，页内锚点指回 #tool；旁一行安静的下划线链接去定价",
+        "label": "Check this batch"
+      },
+      {
+        "type": "footer",
+        "variant": "深墨页脚：左侧标记与一句小字，右侧三组链接（Product / Support / Legal），顶部一条洋红/印青双套",
+        "label": "Footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav",
+          "label": "Header"
+        },
+        {
+          "type": "stack",
+          "variant": "定价页题头：紧凑 H1 与一句导语居中在内容列，下面是月付/年付切换与四张并排套餐卡",
+          "children": [
+            {
+              "type": "hero",
+              "variant": "仅标题与一句导语，无图、无徽章",
+              "source": "opening",
+              "label": "Pricing",
+              "emphasis": "lead"
+            },
+            {
+              "type": "cards",
+              "variant": "四卡并排（Free / Order Pass / Pro / Studio），每卡名称、大号价格、周期、额度、三到五条权",
+              "source": "plans",
+              "label": "Plans"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "table",
+                  "variant": "一张对比表，行按分组小标题归类，推荐列淡洋红着色；手机端改为带标签的行卡",
+                  "source": "comparison",
+                  "label": "Compare plans",
+                  "mobilePresentation": "cards"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "variant": "折叠问答，每项一次只展开一个",
+          "source": "faq",
+          "label": "Questions"
+        },
+        {
+          "type": "footer",
+          "label": "Footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav",
+          "label": "Header"
+        },
+        {
+          "type": "row",
+          "variant": "左侧是页面标题与说明，右侧是站点的消息表单；手机端表单排在说明之后、详细指引之前",
+          "children": [
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "hero",
+                  "variant": "标题与段落左对齐，无图",
+                  "source": "opening",
+                  "label": "Contact Print Batch Check",
+                  "emphasis": "lead"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "四条指引以带小标题的卡片式列表排成两列，每条只有标题与一段短文",
+                  "source": "what-to-write-about"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "左栏",
+                  "source": "when-to-expect-a-reply"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "右栏",
+                  "source": "what-this-form-cannot-help-with"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "label": "Footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav",
+          "label": "Header"
+        },
+        {
+          "type": "hero",
+          "variant": "法律页题头：左对齐的 H1 与一段导语，浅印纸地面，无图",
+          "source": "opening",
+          "label": "Print Batch Check privacy policy"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 8,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "阅读列：H2 + 段落 + 带小标题的说明项",
+                  "source": "pdfs-stay-in-your-browser"
+                },
+                {
+                  "type": "prose",
+                  "variant": "同上",
+                  "source": "what-the-page-stores"
+                },
+                {
+                  "type": "prose",
+                  "variant": "同上",
+                  "source": "paid-plans"
+                },
+                {
+                  "type": "prose",
+                  "variant": "同上",
+                  "source": "your-choices"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 4,
+              "sticky": true,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "右侧停留的页内目录与一句本地处理提示（只放链接，不复述正文）",
+                  "source": "pdfs-stay-in-your-browser",
+                  "label": "On this page"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "variant": "折叠问答，与首页同一套问答样式",
+          "source": "faq",
+          "label": "Questions"
+        },
+        {
+          "type": "footer",
+          "label": "Footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav",
+          "label": "Header"
+        },
+        {
+          "type": "hero",
+          "variant": "法律页题头：左对齐 H1 与导语，无图",
+          "source": "opening",
+          "label": "Print Batch Check terms of use"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 8,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "阅读列",
+                  "source": "what-this-site-is"
+                },
+                {
+                  "type": "prose",
+                  "variant": "阅读列",
+                  "source": "your-responsibilities"
+                },
+                {
+                  "type": "prose",
+                  "variant": "阅读列",
+                  "source": "paid-plans"
+                },
+                {
+                  "type": "prose",
+                  "variant": "阅读列",
+                  "source": "liability"
+                },
+                {
+                  "type": "prose",
+                  "variant": "阅读列",
+                  "source": "changes"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 4,
+              "sticky": true,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "右侧停留的页内目录",
+                  "source": "what-this-site-is",
+                  "label": "On this page"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "variant": "折叠问答",
+          "source": "faq",
+          "label": "Questions"
+        },
+        {
+          "type": "footer",
+          "label": "Footer"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav",
+          "label": "Header"
+        },
+        {
+          "type": "hero",
+          "variant": "法律页题头：左对齐 H1 与导语，无图",
+          "source": "opening",
+          "label": "Print Batch Check cookie notice"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 8,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "阅读列",
+                  "source": "what-is-stored"
+                },
+                {
+                  "type": "prose",
+                  "variant": "阅读列",
+                  "source": "what-is-not-used"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "label": "Footer"
+        }
+      ]
+    }
+  },
+  "/refund/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav",
+          "label": "Header"
+        },
+        {
+          "type": "hero",
+          "variant": "法律页题头：左对齐 H1 与导语，含一个去联系页的实色主按钮，无图",
+          "source": "opening",
+          "label": "Print Batch Check refund policy"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 8,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "阅读列",
+                  "source": "when-a-refund-is-given"
+                },
+                {
+                  "type": "prose",
+                  "variant": "阅读列",
+                  "source": "how-to-request-it"
+                },
+                {
+                  "type": "prose",
+                  "variant": "阅读列",
+                  "source": "what-is-not-covered"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 4,
+              "sticky": true,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "右侧停留的页内目录",
+                  "source": "when-a-refund-is-given",
+                  "label": "On this page"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "variant": "折叠问答",
+          "source": "faq",
+          "label": "Questions"
+        },
+        {
+          "type": "footer",
+          "label": "Footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav",
+          "variant": "单行页眉：左侧套准角标 + 站名 Print Batch Check，右侧三个链接成组靠近；底色为浅印纸色，与下方洋红工",
+          "label": "Header"
+        },
+        {
+          "type": "stack",
+          "variant": "首屏工具舞台：整幅洋红印场，仅一行紧凑 H1，下接一张白色大工具卡；opening 段的说明文字作为 intro 排在工",
+          "children": [
+            {
+              "type": "hero",
+              "variant": "仅一行 H1（冻结标题），上方无导语、无徽章、无图片；白色文字压在洋红场上",
+              "source": "opening",
+              "label": "Print ready file checker for a batch of PDFs",
+              "emphasis": "lead"
+            },
+            {
+              "type": "tool",
+              "variant": "一张白色大圆角工具卡：左侧为文件投递区、四个规格字段（Units、Trim width、Trim height、Blee",
+              "label": "Batch PDF check",
+              "capability": "batch-pdf-check"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "variant": "首屏以下回到浅印纸地面：左文右图的规格段",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "H2 与一句导语在下，三条说明以紧凑清单排在导语之后；段落左缘与工具卡左缘对齐",
+                  "source": "specification"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "media",
+                  "variant": "一张 4:3 横向照片压满栏宽，浅墨色调退到文字后面，图下小字说明只描述画面里看得见的东西",
+                  "source": "specification",
+                  "label": "Stacked proof sheets on the counter"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "本段右侧（宽屏）配一张代码绘制的双套准线示意：实线洋红成品框、虚线印青出血框、两者间空带标注毫米读数——页面只画线，不用",
+                  "source": "boxes-and-coverage"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "清单交接段：CSV 字段名（file、page、issue、expected、measured、next_step）成组",
+                  "source": "handoff-and-limits"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "variant": "折叠问答，一次只展开一项；问题用标题字重，答案常规色，展开图标是套准角标的简化",
+          "source": "faq",
+          "label": "Questions"
+        },
+        {
+          "type": "actions",
+          "variant": "页尾唯一动作：实色洋红主按钮「Check this batch」，页内锚点指回 #tool；旁一行安静的下划线链接去定价",
+          "label": "Check this batch"
+        },
+        {
+          "type": "footer",
+          "variant": "深墨页脚：左侧标记与一句小字，右侧三组链接（Product / Support / Legal），顶部一条洋红/印青双套",
+          "label": "Footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "batch-pdf-check",
+    "title": "Batch print-ready PDF check",
+    "jtbd": "Reads a batch of local PDFs in the browser, compares each page's declared TrimBox and BleedBox plus rendered artwork coverage against one trim size and bleed setting, and reports per-file, per-page issues with a CSV export.",
+    "inputs": [
+      {
+        "id": "unit",
+        "kind": "select",
+        "label": "Units",
+        "required": true,
+        "options": [
+          {
+            "value": "mm",
+            "label": "Millimeters"
+          },
+          {
+            "value": "in",
+            "label": "Inches"
+          }
+        ]
+      },
+      {
+        "id": "trim-width",
+        "kind": "number",
+        "label": "Trim width",
+        "placeholder": "8.5",
+        "required": true
+      },
+      {
+        "id": "trim-height",
+        "kind": "number",
+        "label": "Trim height",
+        "placeholder": "11",
+        "required": true
+      },
+      {
+        "id": "bleed",
+        "kind": "number",
+        "label": "Bleed on all four sides",
+        "placeholder": "0.125",
+        "required": true
+      },
+      {
+        "id": "coverage-tolerance",
+        "kind": "number",
+        "label": "Artwork coverage tolerance (%)",
+        "placeholder": "1"
+      },
+      {
+        "id": "batch",
+        "kind": "file",
+        "label": "PDFs in this batch",
+        "required": true,
+        "multiple": true,
+        "typical": {
+          "kind": "document",
+          "profile": "a batch of 5–50 customer-supplied print PDFs, 1–200 pages each, mixed page sizes, some exported from Canva or Office, 0.2–50 MB per file"
+        }
+      }
+    ],
+    "output": {
+      "label": "A per-file, per-page result with a correction checklist CSV",
+      "description": "For every PDF: file name, page count and a status word — Pass, Needs correction or Manual review. For every page: a rendered page thumbnail with a code-drawn overlay (solid magenta TrimBox keyline, da"
+    },
+    "acceptance": [
+      {
+        "id": "single-invoice-letter",
+        "given": {
+          "unit": "in",
+          "trim-width": "8.5",
+          "trim-height": "11",
+          "bleed": "0.125"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "sample-invoice.pdf"
+          },
+          {
+            "kind": "contains",
+            "value": "TrimBox"
+          },
+          {
+            "kind": "contains",
+            "value": "BleedBox"
+          },
+          {
+            "kind": "contains",
+            "value": "Page 1"
+          }
+        ],
+        "files": {
+          "batch": {
+            "name": "sample-invoice.pdf",
+            "mimeType": "application/pdf",
+            "base64": "JVBERi0xLjQK"
+          }
+        }
+      },
+      {
+        "id": "mm-flyer-trim",
+        "given": {
+          "unit": "mm",
+          "trim-width": "148",
+          "trim-height": "210",
+          "bleed": "3"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "flyer.pdf"
+          },
+          {
+            "kind": "contains",
+            "value": "148"
+          },
+          {
+            "kind": "contains",
+            "value": "210"
+          },
+          {
+            "kind": "contains",
+            "value": "mm"
+          }
+        ],
+        "files": {
+          "batch": {
+            "name": "flyer.pdf",
+            "mimeType": "application/pdf",
+            "base64": "JVBERi0xLjQK"
+          }
+        }
+      },
+      {
+        "id": "missing-trim-value-errors",
+        "given": {
+          "unit": "mm",
+          "trim-width": "",
+          "trim-height": "297",
+          "bleed": "3"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Enter a trim width"
+          }
+        ],
+        "files": {
+          "batch": {
+            "name": "poster.pdf",
+            "mimeType": "application/pdf",
+            "base64": "JVBERi0xLjQK"
+          }
+        },
+        "expectedState": "error"
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Every PDF is read from disk and rendered on the visitor's own device with pdf.js served from this site. No file, file name or page result is uploaded, stored or sent anywhere; the trim size and bleed"
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Reads a batch of local PDFs in the browser, compares each page's declared TrimBox and BleedBox plus rendered artwork coverage against one trim size and bleed setting, and reports per-file, per-page issues with a CSV export."],"requiresAuth":true,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in"],"reviewPricing":true},
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "129134e4886ff1d03391690d4645f0002a46265c42e43583d6a29b1f9c43088f",
+  "assetPlan": [
+  {
+    "path": "/images/proof-sheets-counter.png",
+    "subject": "",
+    "purpose": "",
+    "alt": "Printed proof sheets of several sizes stacked on a print shop counter beside a paper job ticket.",
+    "source": "https://images.pexels.com/photos/9869063/pexels-photo-9869063.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/close-up-photo-of-a-bondpaper-9869063/",
+    "license": "pexels-license",
+    "attribution": "Brando.ltd via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "specification",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "",
+    "shape": "",
+    "caption": "The batch lands on the counter as sheets in more than one size; one order specification still has to cover all of them."
+  },
+  {
+    "path": "/images/entities/tier-free.svg",
+    "subject": "Free",
+    "purpose": "",
+    "alt": "Free",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "tier-free",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/tier-pro.svg",
+    "subject": "Pro (monthly)",
+    "purpose": "",
+    "alt": "Pro (monthly)",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "tier-pro",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/tier-pro-annual.svg",
+    "subject": "Pro (yearly)",
+    "purpose": "",
+    "alt": "Pro (yearly)",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "tier-pro-annual",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/tier-studio.svg",
+    "subject": "Studio (monthly)",
+    "purpose": "",
+    "alt": "Studio (monthly)",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "tier-studio",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/tier-studio-annual.svg",
+    "subject": "Studio (yearly)",
+    "purpose": "",
+    "alt": "Studio (yearly)",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "tier-studio-annual",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/tier-order-pass.svg",
+    "subject": "Order Pass",
+    "purpose": "",
+    "alt": "Order Pass",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "tier-order-pass",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#F0F1EE;--surface:#FFFFFF;--text:#15171A;--accent:#C4146B;--on-accent:#FFFFFF;--secondary:#17687A;--ink-soft:#3B4046;--line:#D5D8D2;--field-edge:#6C7279;--tint:#F7E7EE;--radius:12px;--radius-lg:20px}\nhtml{background:var(--background)}\nbody{background:var(--background);color:var(--text);font-family:'IBM Plex Sans',ui-sans-serif,system-ui,sans-serif;font-variant-numeric:tabular-nums}\nh1,h2,h3,.ss-brand{font-family:'Sora',ui-sans-serif,system-ui,sans-serif;font-weight:600;letter-spacing:-0.015em;text-wrap:balance}\np{text-wrap:pretty}\n.ss-header{background:var(--background)}\n.ss-brand{display:inline-flex;align-items:center;gap:10px;color:var(--text);font-weight:600}\n.ss-brand svg{width:34px;height:34px;display:block}\n.ss-nav a{color:var(--text);text-decoration:none;font-weight:500;padding:10px 12px;border-radius:8px;min-height:44px;display:inline-flex;align-items:center}\n.ss-nav a:hover{background:#E2E5DF}\n.ss-nav a:active{background:#D5D9D2}\n.ss-nav a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}\n.ss-nav a[aria-current=\"page\"]{color:var(--accent)}\n.ss-hero{background:var(--accent);color:var(--on-accent)}\n.ss-hero-head h1{color:var(--on-accent)}\n.ss-hero-intro p{color:var(--on-accent)}\n.ss-tool{position:relative;background:var(--surface);color:var(--text);border-radius:var(--radius-lg);padding:var(--space-6,24px)}\n.ss-tool::after{content:\"\";position:absolute;inset:-10px;border:2px dashed rgba(255,255,255,.62);border-radius:calc(var(--radius-lg) + 8px);pointer-events:none;animation:keylineIn .5s ease-out both}\n@keyframes keylineIn{from{opacity:0;transform:scale(.985)}to{opacity:1;transform:none}}\n.ss-drop{border:2px solid var(--field-edge);border-radius:var(--radius);background:#FBFCFA;padding:20px;display:flex;flex-direction:column;gap:12px;transition:background-color .16s ease,border-color .16s ease}\n.ss-drop:hover{border-color:var(--text);background:#F4F6F3}\n.ss-drop.is-dragover{border-color:var(--accent);background:var(--tint)}\n.ss-drop button,.ss-choose{appearance:none;background:var(--text);color:#fff;border:0;border-radius:10px;min-height:48px;padding:0 22px;font:600 16px/1 'Sora',sans-serif;cursor:pointer;transition:background-color .16s ease,transform .1s ease}\n.ss-drop button:hover{background:#000}\n.ss-drop button:active{background:#000;transform:translateY(1px)}\n.ss-drop button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}\n.ss-field-label{font-size:14px;font-weight:600;color:var(--ink-soft)}\n.ss-field-hint{font-size:14px;color:var(--ink-soft)}\n.ss-field input,.ss-field select,.ss-field .ss-field-control{appearance:none;width:100%;min-height:48px;padding:0 14px;border:2px solid var(--field-edge);border-radius:10px;background:var(--surface);color:var(--text);font:500 17px/1.2 'IBM Plex Sans',sans-serif;transition:border-color .16s ease,background-color .16s ease}\n.ss-field input:hover,.ss-field select:hover{border-color:var(--text)}\n.ss-field input:focus-visible,.ss-field select:focus-visible,.ss-field .ss-field-control:focus-visible{outline:3px solid var(--accent);outline-offset:2px}\n.ss-field input[aria-invalid=\"true\"]{border-color:#A0124F;background:var(--tint)}\nbutton.ss-primary{appearance:none;border:0;border-radius:12px;min-height:56px;padding:0 28px;background:var(--accent);color:var(--on-accent);font:600 18px/1 'Sora',sans-serif;cursor:pointer;transition:background-color .16s ease,transform .1s ease}\nbutton.ss-primary:hover{background:#A80F5B}\nbutton.ss-primary:active{background:#8E0C4C;transform:translateY(1px)}\nbutton.ss-primary:focus-visible{outline:3px solid var(--text);outline-offset:3px}\nbutton.ss-primary[aria-disabled=\"true\"]{background:#F3E3EA;color:#7A5566;border:2px dashed #C99BB0;cursor:not-allowed}\nbutton.ss-primary[aria-disabled=\"true\"]:hover{background:#F3E3EA}\n.ss-secondary{appearance:none;background:none;border:0;padding:0;color:var(--text);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;min-height:44px;font:500 16px/1.2 'IBM Plex Sans',sans-serif;cursor:pointer}\n.ss-secondary:hover{color:var(--accent)}\n.ss-secondary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}\n.ss-tool-more summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:600;color:var(--ink-soft)}\n.ss-tool-more summary:hover{color:var(--text)}\n.ss-tool-more summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}\n.ss-tool-more[open] summary{color:var(--text)}\n.ss-result{background:#FBFCFA;border-radius:16px;padding:20px}\n.ss-result [data-row]{animation:rowIn .26s ease-out both}\n@keyframes rowIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}\n.ss-progress{height:8px;border-radius:999px;background:#F0D8E3;overflow:hidden}\n.ss-progress i{display:block;height:100%;background:var(--accent);border-radius:999px;transition:width .3s ease}\n.ss-sheet{background:#fff;border-radius:6px}\n.ss-keyline-trim{stroke:var(--accent);stroke-width:2;fill:none}\n.ss-keyline-bleed{stroke:var(--secondary);stroke-width:2;stroke-dasharray:6 5;fill:none}\n.ss-section{background:var(--background)}\n.ss-footer{background:var(--text);color:var(--background)}\n.ss-footer a{color:var(--background);text-decoration:none}\n.ss-footer a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}\n.ss-footer a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}\n.ss-footer .ss-muted{color:#B7BCC2}\n@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "batch-pdf-check"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Sora:wght@400;700&display=swap"],
+  "ogImage": "/images/proof-sheets-counter.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Product",
+    "links": [
+      {
+        "label": "PDF Checker",
+        "href": "/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      }
+    ]
+  },
+  {
+    "title": "Support",
+    "links": [
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      },
+      {
+        "label": "Refund Policy",
+        "href": "/refund/"
+      }
+    ]
+  },
+  {
+    "title": "Legal",
+    "links": [
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookie Notice",
+        "href": "/cookies/"
+      }
+    ]
+  }
+],
+  "footerNote": "Print Batch Check is an independent browser-local checker run by its owner. It reports the boxes and artwork coverage it reads and does not approve a file for press."
+}

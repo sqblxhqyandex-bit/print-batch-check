@@ -1,0 +1,71 @@
+{
+  "title": "Print Batch Check – Cookie Notice",
+  "description": "Print Batch Check sets no advertising or tracking cookies. This notice lists the one storage item the page keeps in your browser and why.",
+  "h1": "Print Batch Check cookie notice",
+  "heroText": "This notice covers the small amount of storage this site keeps in your browser. Print Batch Check has no advertising or tracking cookies and no analytics script that follows you to other sites.",
+  "ctas": [
+    {
+      "label": "Read the privacy policy",
+      "href": "/privacy/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-is-stored",
+      "title": "What is stored in your browser",
+      "body": "One item is kept in your own browser, and it is there so a repeat batch starts from the same trim size and bleed you last used.",
+      "items": [
+        {
+          "title": "Your check setting",
+          "body": "The trim size and bleed you set are stored on this device. It never travels to this site, and clearing your browser's site data removes it."
+        },
+        {
+          "title": "Nothing else from a check",
+          "body": "A document you open is read in the browser and is not stored. No cookie holds a file name, a page result or the checklist you exported."
+        },
+        {
+          "title": "Paid plans",
+          "body": "Signing in uses the session the site needs so the page can tell you are logged in. It is set only after you sign in and ends when you sign out."
+        }
+      ]
+    },
+    {
+      "id": "what-is-not-used",
+      "title": "What is not used here",
+      "body": "There is no third-party advertising cookie, no conversion pixel and no cross-site tracking on these pages.",
+      "items": [
+        {
+          "title": "No advertising cookies",
+          "body": "Print Batch Check does not serve ads and places no cookie for one. A future change to that would update this notice before it took effect."
+        },
+        {
+          "title": "Payment provider",
+          "body": "A checkout page is run by the payment provider and may set its own cookies to complete the purchase. Print Batch Check does not read or combine those with any of its own storage."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do I have to accept cookies to use the checker?",
+      "answer": "There is no cookie banner to accept because Print Batch Check sets no advertising or tracking cookie. The single item it keeps in your browser is the trim size and bleed you set, and the checker works with it cleared as well."
+    },
+    {
+      "question": "Does the checker remember my files?",
+      "answer": "No. A PDF you open is read in your browser and is not stored, and no cookie carries its name or its result. The only thing kept on the device is your trim size and bleed setting, which you can remove by clearing your browser's site data."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Print Batch Check – Cookie Notice",
+    "description": "Print Batch Check sets no advertising or tracking cookies. This notice lists the one storage item the page keeps in your browser and why.",
+    "url": "https://site.example/cookies/",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Print Batch Check",
+      "url": "https://site.example/"
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "title": "Print Batch Check – Refund Policy",
+  "description": "How refunds work for a Print Batch Check plan or Order Pass: the period in which a request is taken, what to include, and how the money is returned.",
+  "h1": "Print Batch Check refund policy",
+  "heroText": "This policy covers a Print Batch Check subscription and a one-time Order Pass. If a plan did not do the job you bought it for, write through the message form and the request is read against the account it names.",
+  "ctas": [
+    {
+      "label": "Ask the owner about a refund",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "when-a-refund-is-given",
+      "title": "When a refund is given",
+      "body": "A request is taken while a plan is in its first period, and for a one-time Order Pass while its days are still running.",
+      "items": [
+        {
+          "title": "Subscription in its first period",
+          "body": "If your account is in the period first paid for and a batch did not return the result you expected, the period is refunded in full. A later renewal is assessed on the same rule for that renewal."
+        },
+        {
+          "title": "A one-time Order Pass",
+          "body": "While the pass's days are still running, the purchase is refunded in full. A pass that has run out is not refunded, because the days it bought are spent."
+        },
+        {
+          "title": "A batch the checker could not read",
+          "body": "A file the checker reports as unsupported is stated plainly in the report; it does not count as a result your plan bought. That limitation is described on the [pricing page](/pricing/)."
+        }
+      ]
+    },
+    {
+      "id": "how-to-request-it",
+      "title": "How to request a refund",
+      "body": "Send the request from the [contact page](/contact/) and say that it is a refund. The owner reads it and replies at the address on the form.",
+      "items": [
+        {
+          "title": "What to include",
+          "body": "The plan name, the account address you signed in with, and the date of the charge. For a result you did not expect, name the batch and the page in it."
+        },
+        {
+          "title": "Where the money returns",
+          "body": "A refund goes back to the card or payment method the charge came from, through the payment provider that took it. Print Batch Check does not hold your card details and cannot send a refund by another route."
+        },
+        {
+          "title": "What happens to the plan",
+          "body": "The plan or pass ends for that account once the refund is made, and any history saved under it is removed at the same time."
+        }
+      ]
+    },
+    {
+      "id": "what-is-not-covered",
+      "title": "What is not covered",
+      "body": "A refund does not apply to a decision taken from a report the file supported.",
+      "items": [
+        {
+          "title": "A press decision",
+          "body": "Print Batch Check reports the boxes and coverage it reads and does not certify a press file. A run that a printer rejected for colour, fonts or a specification the checker does not cover is not a refund case."
+        },
+        {
+          "title": "A plan that was used",
+          "body": "A subscription past its first period, and a pass whose days have run out, are not refunded. Cancel a subscription before the next renewal to stop the charge."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "How long do I have to ask for a refund?",
+      "answer": "Write while the period you are asking about is the one in force: the first period of a subscription, or the running days of a pass. A request that names the charge and the account address is acted on and a reply goes back to the address on the form."
+    },
+    {
+      "question": "If I cancel, does the rest of my subscription come back as money?",
+      "answer": "No. Cancelling stops the next renewal and the plan stays active to the end of the period you already paid for. If you want that period returned, send a separate refund request through the [contact page](/contact/) and it is read under the rule on this page."
+    },
+    {
+      "question": "Does a refund end my account?",
+      "answer": "A refund ends the plan it covers and removes the history saved under it, while the sign-in itself stays. A new plan can be bought from the [pricing page](/pricing/) later, and the account begins its history again."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Print Batch Check – Refund Policy",
+    "description": "How refunds work for a Print Batch Check plan or Order Pass: the period in which a request is taken, what to include, and how the money is returned.",
+    "url": "https://site.example/refund/",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Print Batch Check",
+      "url": "https://site.example/"
+    }
+  }
+}

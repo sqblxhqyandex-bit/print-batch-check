@@ -1,0 +1,13 @@
+{
+  "available": [
+    "/images/proof-sheets-counter.png",
+    "/images/vision-manifest.json",
+    "/images/entities/tier-free.svg",
+    "/images/entities/tier-pro.svg",
+    "/images/entities/tier-pro-annual.svg",
+    "/images/entities/tier-studio.svg",
+    "/images/entities/tier-studio-annual.svg",
+    "/images/entities/tier-order-pass.svg"
+  ],
+  "missing": []
+}
