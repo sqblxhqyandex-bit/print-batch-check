@@ -1,3 +1,6 @@
+"use client";
+
+import { usePathname } from "next/navigation";
 import type { SiteConfig } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 
@@ -24,15 +27,16 @@ function BrandMark() {
 export function SiteHeader({ config, currentPath }: { config: SiteConfig; currentPath?: string }) {
   const t = uiStringsFor(config.language || "en");
   const nav = ((config.nav || []) as NavLink[]).filter((l) => l && l.href);
-  const here = normalize(currentPath);
-  const logo = (config as unknown as { brandLogo?: string | null }).brandLogo;
+  const pathname = usePathname();
+  const here = normalize(pathname || currentPath);
+  const logo = config.brandLogo;
   return (
     <header className="pbc-header">
       <div className="pbc-header-inner">
         <a className="pbc-brand" href="/" aria-label={t.brandHome}>
           {logo ? (
             // eslint-disable-next-line @next/next/no-img-element
-            <img src={logo} alt="" width={30} height={30} className="pbc-mark-img" />
+            <img src={logo} alt="" width={30} height={30} className="brand-logo" />
           ) : (
             <BrandMark />
           )}
@@ -64,7 +68,12 @@ export function SiteFooter({ config }: { config: SiteConfig }) {
       <div className="pbc-footer-inner">
         <div className="pbc-footer-brandcol">
           <a className="pbc-brand pbc-brand-footer" href="/">
-            <BrandMark />
+            {config.brandLogo ? (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img src={config.brandLogo} alt="" width={30} height={30} className="brand-logo" />
+            ) : (
+              <BrandMark />
+            )}
             <span className="pbc-brand-name">{config.brandName}</span>
           </a>
           {note && <p className="pbc-footer-note">{note}</p>}

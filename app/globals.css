@@ -168,7 +168,8 @@ a:focus-visible {
   min-height: 44px;
 }
 .pbc-brand-name { font-family: var(--font-head); font-weight: 600; font-size: 18px; white-space: nowrap; }
-.pbc-mark, .pbc-mark-img { flex: none; }
+.pbc-mark, .pbc-mark-img, .brand-logo { flex: none; }
+.brand-logo { width: 30px; height: 30px; object-fit: contain; display: block; }
 .pbc-nav { display: flex; align-items: center; gap: 28px; }
 .pbc-nav a {
   color: var(--ink);
