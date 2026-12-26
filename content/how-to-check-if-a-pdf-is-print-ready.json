@@ -1,0 +1,82 @@
+{
+  "title": "How to Check If a PDF Is Print Ready: Page Boxes",
+  "description": "What print ready means for trim size and bleed, how to read TrimBox and BleedBox, and the three failures a batch PDF check catches before files go to print.",
+  "h1": "How to check if a PDF is print ready",
+  "heroText": "Print ready means one thing here: the pages match the order's trim size and carry bleed on all four sides. The batch checker reads the declared page boxes and draws them over the rendered page so you can see where the artwork actually stops. Add the batch to the checker to get the per-page overlay and the correction list.",
+  "ctas": [
+    {
+      "label": "Check a batch now",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-print-ready-means",
+      "title": "Print ready is judged against one order specification",
+      "body": "Print ready is not a stamp a file passes once and for all. It is a judgment against one order specification: a trim size, plus bleed on all four sides, checked on two pieces of evidence — the page boxes the PDF declares and the artwork a renderer actually draws. A page can carry the right boxes and still have artwork that stops short of them; it can also have artwork that reaches the edge while the file declares nothing. Either way the file is not print ready for that order. For a batch, the same specification applies to every file and every page. Open the checker and add the files for the order to see that comparison page by page."
+    },
+    {
+      "id": "page-boxes",
+      "title": "Read the page boxes before the artwork",
+      "body": "Before looking at the artwork, read the PDF page boxes. Each page carries its own set, and the checker reads them per page, normalizes for rotation, and accounts for a non-zero origin so a box is not misread when the page is rotated or its coordinate system starts away from the corner. When you check PDF bleed, the page boxes are where that check starts.",
+      "items": [
+        {
+          "title": "TrimBox",
+          "body": "The finished trim. It is the rectangle the press cuts to, and the one the order's trim size is compared against."
+        },
+        {
+          "title": "BleedBox",
+          "body": "Trim plus bleed. It should extend beyond the TrimBox by the bleed amount the order specifies on all four sides."
+        },
+        {
+          "title": "MediaBox",
+          "body": "The physical sheet. It may be larger than the trim and bleed and can include printer marks or unused area."
+        },
+        {
+          "title": "CropBox",
+          "body": "The visible region a viewer shows. It matters for reading a PDF on screen, but it is not a substitute for the trim or bleed declaration."
+        }
+      ]
+    },
+    {
+      "id": "missing-metadata",
+      "title": "Missing metadata is recorded as missing",
+      "body": "If a page has no TrimBox or no BleedBox, the checker reports it as missing. It does not fill the gap from the MediaBox, the CropBox, a previous page, or an assumed value. That rule keeps the batch honest: a missing declaration is a finding, not a default. The same separation applies to evidence. Declared boxes are kept apart from the rendered page, and the per-page overlay meets them only as a comparison — what the file claims on one side, what the artwork actually does on the other. A declared box is never allowed to stand in for visible coverage."
+    },
+    {
+      "id": "worked-example",
+      "title": "Worked example: declared bleed, artwork stops at trim",
+      "body": "A customer file run through the checker arrived with a BleedBox that declares bleed while the visible artwork stops at the trim line. The per-page overlay draws the declared TrimBox and BleedBox over the rendered page. Along all four edges the rendered artwork ends at the trim line, while the BleedBox extends beyond it, so the overlay shows the gap between the ink and the edge the declaration promises. No measurement is assumed: the expected value comes from the order specification, and the measured evidence comes from the rendered page. The row for that page lists the issue, the expected value, the measured value, the overlay as evidence, and the next step — return the file to the sender to extend the artwork to the BleedBox and resubmit. That is the point of the example: the declaration and the artwork are visible side by side, so the sender is not asked to open the PDF and guess which one is wrong."
+    },
+    {
+      "id": "three-failures",
+      "title": "The three failures a batch check catches",
+      "body": "Across a batch, the check groups findings by file and page so the sender gets one list instead of scattered notes. A file that will not open is flagged for manual review rather than treated as a pass.",
+      "items": [
+        {
+          "title": "Page boxes differ from the order specification",
+          "body": "This includes mixed page sizes inside one batch. Each page's trim and bleed are compared with the same specification, so a file with one size on page one and another later is surfaced rather than averaged away."
+        },
+        {
+          "title": "Missing box metadata",
+          "body": "A page without the boxes the order requires is a failure in its own right."
+        },
+        {
+          "title": "Declared bleed with artwork coverage that stops at the trim line",
+          "body": "The declaration may look correct in a preflight summary; the rendered overlay shows whether the artwork reaches it."
+        }
+      ]
+    },
+    {
+      "id": "correction-checklist",
+      "title": "Hand back the correction checklist",
+      "body": "The CSV export is the handoff. Each row carries the file name, the page number counted from one, the issue, the expected value, the measured value, the evidence, and the next step. That is enough for a sender to act on the named page without opening the tool or asking which page you meant. Treat the export as a print ready PDF checklist by file and page — a PDF preflight checklist for the order — not as a certificate that the job will print perfectly."
+    },
+    {
+      "id": "limits",
+      "title": "What the guide and the check do not cover",
+      "body": "This guide covers trim, bleed and page size only. It does not cover colour, fonts, image resolution or imposition, and the checker does not repair files, add bleed or certify that a job is print ready for press. Pages the check cannot judge go to manual review; they are never counted as passed. Use the result to decide which files need to go back and which pages need attention, then make the print decision in your own workflow."
+    }
+  ]
+}

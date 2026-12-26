@@ -74,6 +74,20 @@
     "lastModified": "2026-12-26"
   },
   {
+    "path": "/how-to-check-if-a-pdf-is-print-ready/",
+    "contentKey": "how-to-check-if-a-pdf-is-print-ready",
+    "title": "How to Check If a PDF Is Print Ready: Page Boxes",
+    "description": "What print ready means for trim size and bleed, how to read TrimBox and BleedBox, and the three failures a batch PDF check catches before files go to print.",
+    "index": true,
+    "canonical": "/how-to-check-if-a-pdf-is-print-ready/",
+    "navLabel": "Print ready guide",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "coverageMode": "inherited_template",
+    "lastModified": "2026-12-26"
+  },
+  {
     "path": "/privacy/",
     "contentKey": "privacy",
     "title": "Print Batch Check – Privacy Policy",
@@ -215,6 +229,10 @@
   {
     "label": "PDF Checker",
     "href": "/"
+  },
+  {
+    "label": "Print ready guide",
+    "href": "/how-to-check-if-a-pdf-is-print-ready/"
   },
   {
     "label": "Pricing",
@@ -1238,6 +1256,10 @@
       {
         "label": "PDF Checker",
         "href": "/"
+      },
+      {
+        "label": "Print ready guide",
+        "href": "/how-to-check-if-a-pdf-is-print-ready/"
       },
       {
         "label": "Pricing",
