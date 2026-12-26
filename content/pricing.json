@@ -30,7 +30,7 @@
         },
         {
           "title": "Order Pass — $4.99 once, 7 days",
-          "body": "One backlog order: 10 batches of up to 50 PDFs for 7 days, with a printable handoff report. Nothing renews — the pass ends after 7 days."
+          "body": "One backlog order: 10 batches of up to 50 PDFs, with a printable handoff report. Nothing renews — the pass simply ends."
         }
       ]
     },
@@ -140,7 +140,7 @@
   "faq": [
     {
       "question": "How does billing work?",
-      "answer": "Pro and Studio bill monthly or yearly from the day you subscribe; the yearly option is one charge for the whole year. Order Pass is a single one-time charge that covers 7 days and does not renew. Card details are handled by the hosted checkout, and any tax is shown there before you pay."
+      "answer": "Pro and Studio bill monthly or yearly from the day you subscribe; the yearly option is one charge for the whole year. Order Pass is a single one-time charge that does not renew. Card details are handled by the hosted checkout, and any tax is shown there before you pay."
     },
     {
       "question": "Can I cancel a subscription?",
@@ -148,7 +148,7 @@
     },
     {
       "question": "What are the refund rules?",
-      "answer": "If a payment was taken in error or the paid features did not work as described, request a refund within the period stated in our refund policy and we will review it. Order Pass is a one-time purchase; once its 7 days have started it is generally not refunded."
+      "answer": "If a payment was taken in error or the paid features did not work as described, request a refund within the period stated in our refund policy and we will review it. Order Pass is a one-time purchase; once the pass has started it is generally not refunded."
     },
     {
       "question": "What happens to my files when a plan ends?",
@@ -185,7 +185,7 @@
             "name": "How does billing work?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Pro and Studio bill monthly or yearly from the day you subscribe; the yearly option is one charge for the whole year. Order Pass is a single one-time charge that covers 7 days and does not renew. Card details are handled by the hosted checkout, and any tax is shown there before you pay."
+              "text": "Pro and Studio bill monthly or yearly from the day you subscribe; the yearly option is one charge for the whole year. Order Pass is a single one-time charge that does not renew. Card details are handled by the hosted checkout, and any tax is shown there before you pay."
             }
           },
           {
@@ -201,7 +201,7 @@
             "name": "What are the refund rules?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "If a payment was taken in error or the paid features did not work as described, request a refund within the period stated in our refund policy and we will review it. Order Pass is a one-time purchase; once its 7 days have started it is generally not refunded."
+              "text": "If a payment was taken in error or the paid features did not work as described, request a refund within the period stated in our refund policy and we will review it. Order Pass is a one-time purchase; once the pass has started it is generally not refunded."
             }
           },
           {

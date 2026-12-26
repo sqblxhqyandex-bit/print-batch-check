@@ -1312,6 +1312,7 @@
     }
   ],
   "footerNote": "Print Batch Check is an independent browser-local checker run by its owner. It reports the boxes and artwork coverage it reads and does not approve a file for press.",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -1320,7 +1321,6 @@
     ],
     "reviewPricing": true
   },
-  "attribution": false,
   "analyticsTags": {
     "ga4": "G-260SPCM1QV"
   },
