@@ -16,6 +16,10 @@ export function PricingPage({ route, content, config }: NativeRouteProps) {
   const page = content as unknown as PricingContent;
   const sections = page.sections ?? [];
   const faq = page.faq ?? [];
+  // The FAQ renders once, under the id "faq": the content's own faq section
+  // carries the heading and intro, the faq entries carry the questions.
+  const faqSection = sections.find((section) => section.id === "faq");
+  const bodySections = sections.filter((section) => section.id !== "faq");
 
   return (
     <>
@@ -40,7 +44,7 @@ export function PricingPage({ route, content, config }: NativeRouteProps) {
           </div>
         </div>
 
-        {sections.map((section, i) => (
+        {bodySections.map((section, i) => (
           <SectionBlock
             key={section.id ?? i}
             section={section}
@@ -48,10 +52,15 @@ export function PricingPage({ route, content, config }: NativeRouteProps) {
           />
         ))}
 
-        {faq.length > 0 && (
+        {(faq.length > 0 || faqSection) && (
           <section className="pbc-section pbc-tone-ground pbc-faq" id="faq">
             <div className="pbc-section-inner">
-              <h2 className="pbc-h2">{t.faqTitle}</h2>
+              <h2 className="pbc-h2">{faqSection?.title ?? t.faqTitle}</h2>
+              {faqSection?.body && (
+                <p className="pbc-prose">
+                  <InlineText text={faqSection.body} />
+                </p>
+              )}
               <div className="pbc-faq-list">
                 {faq.map((entry, i) => (
                   <details key={i} className="pbc-faq-item">

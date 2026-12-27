@@ -122,6 +122,9 @@ async function handleEvents(request, env) {
   if (!path.startsWith("/")) path = "/" + path;
   const props = cleanProps(data.props);
   const sid = typeof data.sid === "string" && ID_RE.test(data.sid) ? data.sid : "";
+  // The event table lives in the D1 database bound as DB. Without that binding
+  // the writer has nowhere to store the event and says so in the response.
+  if (!env.DB) return json(503, { error: "storage_unavailable" }, env);
   const id = "evt_" + hex16();
   const occurredAt = new Date().toISOString();
   try {
@@ -165,6 +168,8 @@ async function handleContact(request, env) {
       path = "/contact/";
     }
   }
+  // Contact messages share the same D1 binding; report missing storage plainly.
+  if (!env.DB) return json(503, { error: "storage_unavailable" }, env);
   const id = "msg_" + hex16();
   const createdAt = new Date().toISOString();
   try {

@@ -53,6 +53,8 @@ const primary = {
   resultEmptyHint: "Page-by-page results and a correction checklist appear here after a check.",
   csvDownload: "Download correction checklist (CSV)",
   restart: "Check another batch",
+  feedbackInvite: "Got your result? Tell us how this batch went — what read clearly and what did not.",
+  feedbackAction: "Send feedback",
 
   // Errors
   errorNoFiles: "Add at least one PDF file first.",

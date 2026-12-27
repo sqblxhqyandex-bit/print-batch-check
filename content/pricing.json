@@ -144,11 +144,11 @@
     },
     {
       "question": "Can I cancel a subscription?",
-      "answer": "Yes, you can cancel at any time from your plan settings. The plan stays active to the end of the period you already paid for, then drops back to the free limits. Your batches already checked stay visible for the history window your plan gave you."
+      "answer": "Yes. Cancelling stops the next renewal and the plan stays active to the end of the period you already paid for, then drops back to the free limits. The rest of that period does not come back as money: if you want it returned, send a separate refund request through the [contact page](/contact/) and it is read under the [refund policy](/refund/)."
     },
     {
       "question": "What are the refund rules?",
-      "answer": "If a payment was taken in error or the paid features did not work as described, request a refund within the period stated in our refund policy and we will review it. Order Pass is a one-time purchase; once the pass has started it is generally not refunded."
+      "answer": "A subscription is refunded in full when the request is made in its first period and a batch did not return the result you expected; a later renewal is read on the same rule for that renewal. A one-time Order Pass is refunded in full while its days are still running, and not once they have run out. Send the request through the [contact page](/contact/) with the plan name, the account address you signed in with and the date of the charge. The money goes back through the payment provider that took it, the plan or pass ends with the refund and its saved history is removed, while the sign-in itself stays. The full terms are on the [refund policy](/refund/) page."
     },
     {
       "question": "What happens to my files when a plan ends?",

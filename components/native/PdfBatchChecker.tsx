@@ -443,6 +443,11 @@ export function PdfBatchChecker({ t }: { t: UiStrings }) {
                 </button>
               </div>
 
+              <p className="pbc-hint pbc-feedback" data-shipsite-review-prompt>
+                {t.feedbackInvite}{" "}
+                <a href="/contact/">{t.feedbackAction}</a>
+              </p>
+
               <div className="pbc-report-files">
                 {report.files.map((f) => (
                   <section key={f.name} className="pbc-report-file">

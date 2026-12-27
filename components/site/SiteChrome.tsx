@@ -1,6 +1,8 @@
 "use client";
 
 import { usePathname } from "next/navigation";
+import { SiteEvents } from "@/components/SiteEvents";
+import { AnalyticsTags } from "@/components/site/AnalyticsTags";
 import type { SiteConfig } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 
@@ -64,7 +66,10 @@ export function SiteFooter({ config }: { config: SiteConfig }) {
   const note = (config as unknown as { footerNote?: string | null }).footerNote;
   const year = new Date().getFullYear();
   return (
-    <footer className="pbc-footer">
+    <>
+      <SiteEvents />
+      <AnalyticsTags />
+      <footer className="pbc-footer">
       <div className="pbc-footer-inner">
         <div className="pbc-footer-brandcol">
           <a className="pbc-brand pbc-brand-footer" href="/">
@@ -103,6 +108,7 @@ export function SiteFooter({ config }: { config: SiteConfig }) {
           </a>
         </p>
       </div>
-    </footer>
+      </footer>
+    </>
   );
 }
